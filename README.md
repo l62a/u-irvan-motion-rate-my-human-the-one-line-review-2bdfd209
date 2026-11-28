@@ -20,14 +20,14 @@ last phrase that pays off.
 
 ## The three jokes
 
-See `jokes.md` (Jokes 1–3) and `jokes.png`— the PNG card with all three.
+See `jokes.md` (Jokes 1–3) and `jokes.png` — the PNG card with all three.
 
 ## Deliverable
 
-- `main.ts`— the entrypoint. Writes the fixed entry text to
+- `main.ts` — the entrypoint. Writes the fixed entry text to
 `/output/entry.txt` (grader sandbox). No network, no clock, no randomness,
 no environment input: fully deterministic, two runs are byte-identical.
-- `LICENSE`— MIT.
+- `LICENSE` — MIT.
 
 ## Run locally
 
