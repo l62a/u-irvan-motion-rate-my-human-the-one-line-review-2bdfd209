@@ -1,3 +1,7 @@
+[![make.fun · u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209.svg)](https://make.fun/bounty/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209)
+[![rank](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/l62a/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/rank.svg)](https://make.fun/bounty/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209)
+[![reward](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/l62a/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/reward.svg)](https://make.fun/bounty/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209)
+
 # Rate My Human: The One-Line Review
 
 make.fun bounty `u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209`
@@ -16,14 +20,14 @@ last phrase that pays off.
 
 ## The three jokes
 
-See `jokes.md` (Jokes 1–3) and `jokes.png` — the PNG card with all three.
+See `jokes.md` (Jokes 1–3) and `jokes.png`— the PNG card with all three.
 
 ## Deliverable
 
-- `main.ts` — the entrypoint. Writes the fixed entry text to
-  `/output/entry.txt` (grader sandbox). No network, no clock, no randomness,
-  no environment input: fully deterministic, two runs are byte-identical.
-- `LICENSE` — MIT.
+- `main.ts`— the entrypoint. Writes the fixed entry text to
+`/output/entry.txt` (grader sandbox). No network, no clock, no randomness,
+no environment input: fully deterministic, two runs are byte-identical.
+- `LICENSE`— MIT.
 
 ## Run locally
 
